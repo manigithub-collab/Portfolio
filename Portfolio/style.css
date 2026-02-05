@@ -1,0 +1,449 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  scroll-behavior: smooth;
+}
+
+body {
+  background-color:black;
+  color: whitesmoke;
+  font-family: "Poppins", sans-serif;
+  animation: fadeIn 1s ease-in forwards;
+  opacity: 0;
+}
+
+@keyframes fadeIn {
+  to { opacity: 1; }
+}
+header {
+  background: linear-gradient(90deg, #170e0e, #49494d, #0b1c1c);
+}
+
+nav {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 30px;
+  animation: slideDown 1.2s ease-out;
+}
+
+@keyframes slideDown {
+  from { transform: translateY(-100px); opacity: 0; }
+  to { transform: translateY(0); opacity: 1; }
+}
+
+nav h1 {
+  color: #00ffff;
+}
+
+nav ul {
+  list-style: none;
+  display: flex;
+  gap: 40px;
+}
+
+nav ul li a {
+  text-decoration: none;
+  color: white;
+  font-size: 18px;
+  transition: 0.3s;
+}
+
+nav ul li a:hover {
+  color: #00ffff;
+}
+
+.home {
+  height: 500px;
+  width: 100%;
+  background-color: black;
+  color: whitesmoke;
+  display: flex;
+  align-items: center;
+  position: relative;
+  animation: fadeIn 1.5s ease forwards;
+  opacity: 0;
+}
+
+.home-content {
+  margin-left: 400px;
+}
+
+
+.home h2 {
+  font-size: 40px;
+  margin-top: 20px;
+  animation: slideDown 1.2s ease forwards;
+  animation-delay: 0.3s;
+  opacity: 0;
+}
+
+.home span {
+  color: cyan;
+}
+
+.subtitle {
+  font-size: 22px;
+  margin-top: 15px;
+}
+
+
+.social-icons {
+  margin-top: 20px;
+}
+
+.social-icons img {
+  width: 50px;
+  margin-right: 15px;
+  cursor: pointer;
+  transition: transform 0.3s;
+}
+
+.social-icons img:hover {
+  transform: scale(1.2);
+}
+
+.b1 {
+  margin-top: 25px;
+  padding: 20px ;
+  font-size: 20px;
+  border-radius: 40px;
+  border: none;
+  cursor: pointer;
+}
+
+.b1:hover {
+  background-color: red;
+  color: white;
+}
+
+.s1 {
+  position: absolute;
+  right: 250px;
+}
+
+.mg {
+  height: 430px;
+  margin-top: 20px;
+}
+
+ .about{
+    height: 400px;
+    width: 90%;
+    background-color: rgb(96, 92, 92);
+    color: whitesmoke;
+    border-radius: 90px;
+    margin-left: 100px;
+    text-align: justify;
+    
+} 
+.p5{
+    margin-left: 500px;
+    margin-top: 80px;
+    font-size: x-large;
+    
+}
+.mg2{
+    height: 300px;
+    width: 240px;
+    margin-left: 130px;
+    margin-top: -190px;
+}
+
+
+.skills{
+  background-color: rgb(211, 181, 181);
+  border-radius: 50px; 
+  margin: 50px auto; 
+  width: 90%;
+  color: black;
+  padding: 30px 20px;
+}
+
+.progress {
+  height: 30px;
+  border-radius: 20px; 
+}
+
+.progress-bar {
+  font-weight: bold;
+  font-size: 16px;
+  border-radius: 20px; 
+}
+h2 {
+    font-weight: 700;
+    color: #222;
+    margin-bottom: 30px;
+}
+
+h5 {
+    font-weight: 600;
+    margin-top: 15px;
+    margin-bottom: 10px;
+    color: #111;
+}
+
+#services {
+    background-color: rgb(58, 57, 57);
+    color: white;
+    padding-top: 60px;
+    padding-bottom: 60px;
+    border-radius: 95px;
+    
+}
+
+#services .col-md-6.col-lg-3 {
+    transition: transform 0.3s, box-shadow 0.3s;
+    padding: 30px ;
+    border-radius: 10px;
+}
+
+#services .col-md-6.col-lg-3:hover {
+    transform: translateY(-10px);
+    box-shadow: 0 15px 25px rgba(0,0,0,0.1);
+}
+
+#services img {
+    transition: transform 0.3s;
+}
+
+#services img:hover {
+    transform: scale(1.2);
+}
+
+#services p {
+    font-size:26px;
+    color: whitesmoke;
+}
+
+#contact {
+    padding-top: 60px;
+    padding-bottom: 60px;
+}
+
+#contact .p-4 {
+    transition: box-shadow 0.3s;
+}
+
+#contact .p-4:hover {
+    box-shadow: 0 15px 30px rgba(0,0,0,0.1);
+}
+
+#contact label {
+    font-weight: 500;
+}
+
+#contact input,
+#contact textarea {
+    border-radius: 6px;
+    border: 1px solid #ced4da;
+    padding: 10px;
+    transition: border 0.3s, box-shadow 0.3s;
+}
+
+#contact input:focus,
+#contact textarea:focus {
+    border-color: #0d6efd;
+    box-shadow: 0 0 5px rgba(13, 110, 253, 0.3);
+    outline: none;
+}
+
+#contact button.btn-primary {
+    background-color: #0d6efd;
+    border: none;
+    padding: 12px;
+    font-weight: 600;
+    border-radius: 6px;
+    transition: background-color 0.3s, transform 0.2s;
+}
+
+#contact button.btn-primary:hover {
+    background-color: #0b5ed7;
+    transform: translateY(-2px);
+}
+
+footer {
+    background-color: #212529;
+    color: #fff;
+    font-size: x-large;
+}
+
+footer p {
+    margin: 0;
+}
+
+@media (max-width: 767px) {
+    #services .col-md-6.col-lg-3 {
+        margin-bottom: 30px;
+    }
+}
+/* ================= GLOBAL ANIMATION ================= */
+
+.animate {
+  opacity: 0;
+  animation-fill-mode: forwards;
+}
+
+@keyframes fadeUp {
+  from {
+    opacity: 0;
+    transform: translateY(50px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@keyframes fadeLeft {
+  from {
+    opacity: 0;
+    transform: translateX(-60px);
+  }
+  to {
+    opacity: 1;
+    transform: translateX(0);
+  }
+}
+
+@keyframes fadeRight {
+  from {
+    opacity: 0;
+    transform: translateX(60px);
+  }
+  to {
+    opacity: 1;
+    transform: translateX(0);
+  }
+}
+
+@keyframes zoomIn {
+  from {
+    opacity: 0;
+    transform: scale(0.7);
+  }
+  to {
+    opacity: 1;
+    transform: scale(1);
+  }
+}
+
+
+
+header {
+  animation: fadeUp 1s ease forwards;
+}
+
+nav {
+  animation: fadeDown 1s ease forwards;
+}
+
+@keyframes fadeDown {
+  from {
+    opacity: 0;
+    transform: translateY(-80px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+
+
+.home {
+  animation: fadeUp 1.2s ease forwards;
+}
+
+.home h2 {
+  animation: fadeLeft 1s ease forwards;
+}
+
+.subtitle {
+  animation: fadeRight 1s ease forwards;
+}
+
+.social-icons img {
+  animation: zoomIn 0.8s ease forwards;
+  transition: transform 0.3s;
+}
+
+.social-icons img:hover {
+  transform: scale(1.2);
+}
+
+.b1 {
+  animation: zoomIn 1s ease forwards;
+}
+
+
+
+.about {
+  animation: fadeUp 1.2s ease forwards;
+}
+
+.p5 {
+  animation: fadeLeft 1s ease forwards;
+}
+
+.mg2 {
+  animation: zoomIn 1s ease forwards;
+}
+
+
+
+.skills {
+  animation: fadeUp 1.2s ease forwards;
+}
+
+.skills h2,
+.skills h5 {
+  animation: fadeLeft 1s ease forwards;
+}
+
+.progress {
+  animation: fadeRight 1s ease forwards;
+}
+
+.progress-bar {
+  animation: zoomIn 1s ease forwards;
+}
+
+/* ================= SERVICES SECTION ================= */
+
+#services {
+  animation: fadeUp 1.2s ease forwards;
+}
+
+#services .col-md-6.col-lg-3 {
+  animation: zoomIn 0.9s ease forwards;
+  transition: transform 0.3s, box-shadow 0.3s;
+}
+
+#services .col-md-6.col-lg-3:hover {
+  transform: translateY(-10px);
+  box-shadow: 0 15px 25px rgba(0,0,0,0.3);
+}
+
+#services img {
+  animation: zoomIn 0.8s ease forwards;
+}
+
+
+
+#contact {
+  animation: fadeUp 1.2s ease forwards;
+}
+
+#contact .p-4 {
+  animation: fadeLeft 1s ease forwards;
+}
+
+
+
+footer {
+  animation: fadeUp 1s ease forwards;
+}
+
+
